@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## 2026-11-30
+
+### Changed
+
+- Repinned `nonfiction-studio` to `v0.2.4`. The quality gate warns when a claim's source record is missing, a corrected source reopens its claims once instead of at every session, and an author can name a cached claim for a re-check.
+
 ## 2026-11-25
 
 ### Changed
