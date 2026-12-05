@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Repinned `nonfiction-studio` to `v0.3.0`. A check of one chapter now reads the whole book, so it warns when that chapter capitalizes a name differently from another chapter. The progress board and status line draw small bars and symbols, with an `--ascii` mode. Two new guides cover starting a new book and adopting an existing one.
 - Repinned `prisant-powertools` to `v0.16.0`. A session resumed with `plab-continue-session` now titles itself in the Claude desktop app from the work it takes up, and a resumed session's log records whether the plan it resumed was followed. The entry's description now ends `Released 2026-12-04.`
 
 ## 2026-11-30
