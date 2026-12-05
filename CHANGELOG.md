@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## 2026-12-04
+
+### Changed
+
+- Repinned `prisant-powertools` to `v0.16.0`. A session resumed with `plab-continue-session` now titles itself in the Claude desktop app from the work it takes up, and a resumed session's log records whether the plan it resumed was followed. The entry's description now ends `Released 2026-12-04.`
+
 ## 2026-11-30
 
 ### Changed
