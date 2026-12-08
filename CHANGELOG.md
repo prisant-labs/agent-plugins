@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Repinned `nonfiction-studio` to `v0.4.0`. Authors can now ask for a developmental read of the whole book, in chapter order, that reports how the book reads without editing any chapter.
 - Repinned `nonfiction-studio` to `v0.3.1`. When an author asks the drafting partner for a formatted citation, it now points to the skill that builds endnotes and a bibliography, instead of to a citation agent that was never shipped.
 
 ## 2026-12-04
