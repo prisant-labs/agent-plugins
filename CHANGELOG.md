@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## 2026-12-09
+
+### Changed
+
+- Repinned `nonfiction-studio` to `v0.5.0`. Authors can now run a deep chapter check that adds a voice review and a continuity review, and every skill now waits for its agent to finish before it reads the agent's output.
+
 ## 2026-12-07
 
 ### Changed
