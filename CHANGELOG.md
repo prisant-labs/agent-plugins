@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## 2026-12-12
+
+### Changed
+
+- Repinned `nonfiction-studio` to `v0.7.0`. Authors can now see a measured record of who wrote each paragraph, keep a ledger of the promises the book makes its reader and check that each is paid, and open the book board, the promise map and the provenance record as pages in a browser.
+
 ## 2026-12-11
 
 ### Changed
