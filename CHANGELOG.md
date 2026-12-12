@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## 2026-12-11
+
+### Changed
+
+- Repinned `nonfiction-studio` to `v0.6.0`. Authors can now draft the AI-use disclosure that Amazon KDP asks for from the book's own AI-use log, confirming every category before anything is written.
+
 ## 2026-12-09
 
 ### Changed
