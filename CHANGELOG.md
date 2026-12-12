@@ -12,6 +12,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Repinned `prisant-powertools` to `v0.17.0`. `/plab-ship` 1.2.0 can release through a repository that releases on merge, deciding per branch whether to bump the version and leaving the tag and the GitHub Release to the workflow; in a repository that has not opted in, it works as before. The entry's description now ends `Released 2026-12-12.`
+
+## 2026-12-12
+
+### Changed
+
 - Repinned `nonfiction-studio` to `v0.7.0`. Authors can now see a measured record of who wrote each paragraph, keep a ledger of the promises the book makes its reader and check that each is paid, and open the book board, the promise map and the provenance record as pages in a browser.
 
 ## 2026-12-11
