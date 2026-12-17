@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## 2026-12-16
+
+### Changed
+
+- Repinned `prisant-powertools` to `v0.18.0`. Three new skills plan, write and refresh a repository's documentation: `/plab-docs-plan`, `/plab-docs-write` and `/plab-docs-refresh`. `/plab-ship` 1.3.0 fixes two cases in which its screen missed a credential. `/plab-guide` 2.3.0 no longer renders PDFs with Microsoft Edge, and needs Chrome or Chromium. The entry's description names the documentation skills and now ends `Released 2026-12-16.`
+
 ## 2026-12-12
 
 ### Changed
