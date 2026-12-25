@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## 2026-12-24
+
+### Changed
+
+- Repinned `prisant-powertools` to `v0.19.0`. `/plab-init-project` 1.4.0 asks its questions first, writes finished files, and shows every change to an existing file before making it. A repository that an earlier version set up may have a `CLAUDE.md` that does not load `AGENTS.md`, and a run with `--dry-run` reports it. The `--no-onboard` option and the `code-python` and `code-node` types are removed. `/plab-docs-refresh` 1.1.0 also finds a code block that never closes.
+
 ## 2026-12-16
 
 ### Changed
