@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Repinned `nonfiction-studio` to `v0.9.1`. The plugin no longer carries a quality tier, because agent-skills-toolkit is retiring its tiers. CI still runs the same checks, and its skills and agents behave as they did in `v0.9.0`. The license now names Prisant Labs as the copyright holder.
 - Repinned `prisant-powertools` to `v0.19.1`. The plugin no longer carries a quality tier, because agent-skills-toolkit is retiring its tiers. CI still checks it against that toolkit's core rules and three house rules. All 18 skills behave as they did in `v0.19.0`.
 
 ## 2026-12-24
