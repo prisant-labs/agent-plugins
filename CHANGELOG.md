@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## 2026-12-27
+
+### Changed
+
+- Repinned `prisant-powertools` to `v0.19.2`. `/plab-wrap-session` 1.14.0 starts only when you ask for a wrap, and its instructions are short enough to survive a long session. `/plab-continue-session` 1.8.1 resumes correctly after a branch is merged and deleted. `/plab-usage-audit` 1.1.2 prices the current models.
+
 ## 2026-12-25
 
 ### Changed
