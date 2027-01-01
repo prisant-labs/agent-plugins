@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## 2027-01-01
+
+### Changed
+
+- Repinned `prisant-powertools` to `v0.20.0`. The documentation map that its docs skills read moves to `docs/internal/docs-map.md`, and a mistake in it is now reported and not ignored. Existing maps keep working in the old place. A new guide shows how to write, check and move one.
+
 ## 2026-12-27
 
 ### Changed
